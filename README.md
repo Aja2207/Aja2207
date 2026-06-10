@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Ajay 👋
 
-<!--
-**Aja2207/Aja2207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics and Communication Engineering Student
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Artificial Intelligence (AI)
+- Data Science
+- Machine Learning (ML)
+- Git
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- Python
+- Java
+- SQL
+- MATLAB
+- LTspice
+- Keil uVision
+- Cadence Virtuoso
+- HTML
+- CSS
+
+## 🎯 Goals
+- Build impactful AI and Data Science projects
+- Strengthen Machine Learning skills
+- Develop expertise in VLSI Design
+- Contribute to open-source projects
+- Create a strong technical portfolio
+
+## 📫 Connect
+- GitHub: https://github.com/YOUR_USERNAME
